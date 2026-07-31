@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Back Button -->
+    <ImageButton
+        android:id="@+id/backBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_11sdp"
+        android:layout_marginStart="@dimen/_15sdp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="@drawable/back_button_style"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <ImageView
+        android:id="@+id/version_NameId"
+        android:layout_width="@dimen/_93sdp"
+        android:layout_height="@dimen/_24sdp"
+        android:src="@drawable/logo_with_txt"
+        app:layout_constraintBottom_toBottomOf="@+id/backBtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/backBtn" />
+
+
+    <TextView
+        android:id="@+id/logoID"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:tag="urdu_text"
+        android:fontFamily="@font/avenir_next_regular"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:text="@string/pay_by_terminal"
+        android:textColor="@color/l_black"
+        android:textSize="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_70sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/version_NameId" />
+
+    <ImageView
+        android:id="@+id/terminalImg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/terminal_img"
+        android:layout_marginTop="@dimen/_10sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/logoID" />
+
+
+    <TextView
+        android:id="@+id/totalPayableTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:tag="urdu_text"
+        android:fontFamily="@font/avenir_next_regular"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:text="@string/total_payable"
+        android:textColor="@color/total_payable_txt"
+        android:textSize="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_30sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/terminalImg" />
+
+    <TextView
+        android:id="@+id/totalAmountTxt"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/avenir_heavy"
+        android:text="Rs. 200"
+        android:textAlignment="center"
+        android:gravity="center"
+        android:layout_marginHorizontal="@dimen/_10sdp"
+        android:textColor="@color/red"
+        android:textSize="@dimen/_50sdp"
+        android:layout_marginTop="@dimen/_5sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/totalPayableTitle" />
+
+
+    <ProgressBar
+        android:id="@+id/paymentProgress"
+        android:layout_width="@dimen/_33sdp"
+        android:layout_height="@dimen/_33sdp"
+        android:indeterminate="true"
+        android:indeterminateTint="@color/red"
+        android:layout_marginTop="@dimen/_10sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/totalAmountTxt" />
+
+    <TextView
+        android:id="@+id/progressTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/avenir_next_regular"
+        android:gravity="center"
+        android:text="@string/processing"
+        android:textColor="@color/total_payable_txt"
+        android:textSize="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_4sdp"
+        app:layout_constraintEnd_toEndOf="@+id/paymentProgress"
+        app:layout_constraintStart_toStartOf="@+id/paymentProgress"
+        app:layout_constraintTop_toBottomOf="@+id/paymentProgress" />
+    
+
+</androidx.constraintlayout.widget.ConstraintLayout>

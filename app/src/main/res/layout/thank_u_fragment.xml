@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/thank_you_bg">
+
+    <ImageView
+        android:id="@+id/version_NameId"
+        android:layout_width="@dimen/_123sdp"
+        android:layout_height="@dimen/_36sdp"
+        android:src="@drawable/logo_with_txt"
+        android:layout_marginTop="@dimen/_4sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/progressTitle" />
+
+    <ImageView
+        android:id="@+id/terminalImg"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/product_pick_img"
+        android:layout_marginTop="@dimen/_23sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/version_NameId" />
+
+
+    <TextView
+        android:id="@+id/progressTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/avenir_next_regular"
+        android:tag="urdu_text"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:text="@string/thank_you_for_using"
+        android:textColor="@color/red"
+        android:textSize="@dimen/_20sdp"
+        android:layout_marginTop="@dimen/_8sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/totalPayableTitle" />
+
+    <TextView
+        android:id="@+id/totalPayableTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/avenir_next_regular"
+        android:tag="urdu_text"
+        android:gravity="center"
+        android:text="@string/your_item_has_been_dispensed"
+        android:textStyle="bold"
+        android:textColor="@color/l_black"
+        android:textSize="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_68sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <Button
+        android:id="@+id/btnDone"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_35sdp"
+        android:layout_marginHorizontal="@dimen/_56sdp"
+        android:layout_marginBottom="@dimen/_17sdp"
+        android:background="@drawable/white_button_style"
+        android:tag="urdu_text"
+        android:fontFamily="@font/avenir_heavy"
+        android:text="@string/done"
+        android:textAlignment="center"
+        android:textAllCaps="false"
+        android:textColor="@color/red"
+        android:textSize="@dimen/_12sdp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Checked state -->
+    <item android:state_checked="true">
+        <layer-list>
+            <!-- Outer circle -->
+            <item
+                android:width="@dimen/_18sdp"
+                android:height="@dimen/_18sdp"
+                android:gravity="center">
+                <shape android:shape="oval">
+                    <solid android:color="@android:color/transparent"/>
+                    <stroke
+                        android:width="2dp"
+                        android:color="@color/red"/>
+                </shape>
+            </item>
+
+            <!-- Inner filled circle -->
+            <item
+                android:width="@dimen/_10sdp"
+                android:height="@dimen/_10sdp"
+                android:gravity="center">
+                <shape android:shape="oval">
+                    <solid android:color="@color/red"/>
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- Unchecked state -->
+    <item android:state_checked="false">
+        <layer-list>
+            <!-- Only outer circle -->
+            <item
+                android:width="@dimen/_18sdp"
+                android:height="@dimen/_18sdp"
+                android:gravity="center">
+                <shape android:shape="oval">
+                    <solid android:color="@android:color/transparent"/>
+                    <stroke
+                        android:width="2dp"
+                        android:color="@color/red"/>
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+</selector>

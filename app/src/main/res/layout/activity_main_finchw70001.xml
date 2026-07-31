@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Sdk.Dispense.MainActivity">
+
+
+    <EditText
+        android:id="@+id/slotEdt"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter slot"
+        android:padding="20dp"
+        android:inputType="number"
+        android:layout_marginHorizontal="100dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/ys_finch_txv_result" />
+
+    <Button
+        android:id="@+id/ys_finch_btn_ship"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="512dp"
+        android:layout_marginTop="20dp"
+        android:text="ship"
+        android:textAllCaps="false"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintRight_toRightOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.086" />
+
+    <Button
+        android:id="@+id/ys_finch_btn_ship_test"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ship test"
+        android:layout_marginTop="20dp"
+        android:textAllCaps="false"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintLeft_toLeftOf="@id/ys_finch_btn_ship"
+        app:layout_constraintTop_toBottomOf="@id/ys_finch_btn_ship"/>
+
+
+    <Button
+        android:id="@+id/ys_finch_btn_refund"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="refund"
+        android:textAllCaps="false"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintLeft_toLeftOf="@id/ys_finch_btn_ship_test"
+        app:layout_constraintTop_toBottomOf="@id/ys_finch_btn_ship_test" />
+
+    <Button
+        android:id="@+id/ys_finch_btn_enable_billandcoin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="enable bill and coin"
+        android:textAllCaps="false"
+        app:layout_constraintLeft_toLeftOf="@id/ys_finch_btn_refund"
+        app:layout_constraintTop_toBottomOf="@id/ys_finch_btn_refund" />
+
+    <Button
+        android:id="@+id/ys_finch_btn_disable_billandcoin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="disable bill and coin"
+        android:textAllCaps="false"
+        app:layout_constraintLeft_toLeftOf="@id/ys_finch_btn_enable_billandcoin"
+        app:layout_constraintTop_toBottomOf="@id/ys_finch_btn_enable_billandcoin" />
+
+    <Button
+        android:id="@+id/ys_finch_btn_bill_escrow_in"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="bill escrow in"
+        android:textAllCaps="false"
+        app:layout_constraintLeft_toLeftOf="@id/ys_finch_btn_disable_billandcoin"
+        app:layout_constraintTop_toBottomOf="@id/ys_finch_btn_disable_billandcoin" />
+
+    <Button
+        android:id="@+id/ys_finch_btn_bill_escrow_out"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="bill escrow out"
+        android:textAllCaps="false"
+        app:layout_constraintLeft_toLeftOf="@id/ys_finch_btn_bill_escrow_in"
+        app:layout_constraintTop_toBottomOf="@id/ys_finch_btn_bill_escrow_in" />
+
+    <Button
+        android:id="@+id/ys_finch_btn_req_pay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="pay"
+        android:textAllCaps="false"
+        app:layout_constraintLeft_toLeftOf="@id/ys_finch_btn_bill_escrow_out"
+        app:layout_constraintTop_toBottomOf="@id/ys_finch_btn_bill_escrow_out" />
+
+    <Button
+        android:id="@+id/ys_finch_btn_req_cancel_pay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="cancel pay"
+        android:textAllCaps="false"
+        app:layout_constraintLeft_toLeftOf="@id/ys_finch_btn_req_pay"
+        app:layout_constraintTop_toBottomOf="@id/ys_finch_btn_req_pay" />
+
+    <Button
+        android:id="@+id/ys_finch_btn_req_query_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="query status"
+        android:textAllCaps="false"
+        app:layout_constraintLeft_toLeftOf="@id/ys_finch_btn_req_cancel_pay"
+        app:layout_constraintTop_toBottomOf="@id/ys_finch_btn_req_cancel_pay" />
+
+
+    <TextView
+        android:id="@+id/ys_finch_txv_result"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:hint="display result"
+        android:textAllCaps="false"
+        android:textSize="20sp"
+        android:textColor="@color/black"
+        app:layout_constraintLeft_toLeftOf="@id/ys_finch_btn_req_query_status"
+        app:layout_constraintTop_toBottomOf="@id/ys_finch_btn_req_query_status" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#DB232C</color>
+
+    <color name="grey">#D2D1D1</color>
+    <color name="lightGreen">#77B82A</color>
+    <color name="darkGreen">#01622B</color>
+    <color name="textRed">#E30613</color>
+    <color name="trans">#00FDFBFB</color>
+
+
+
+    <color name="l_gray">#F5F5F7</color>
+    <color name="l_black">#262626</color>
+    <color name="product_nam_color">#303030</color>
+    <color name="out_of_stock_txt">#868686</color>
+    <color name="dialog_bg_color">#FDA5AD</color>
+    <color name="tray_bg_color">#EEECF1</color>
+    <color name="tray_bg_strok_color">#D3D3D3</color>
+    <color name="cart_bg_strok_color">#BCBCBC</color>
+    <color name="tray_count_txt_color">#7E7E7E</color>
+    <color name="lane_bg_color">#674D4D</color>
+    <color name="line_color">#D0D0D0</color>
+    <color name="payment_txt_color">#4D4D4D</color>
+    <color name="qty_txt_color">#737373</color>
+    <color name="total_payable_txt">#818181</color>
+    <color name="cancel_btn_color">#F1F1F1</color>
+    <color name="divider_color">#B2B2B2</color>
+    <color name="edt_hint_color">#929292</color>
+    <color name="greyText">#4A4A4A</color>
+    <color name="pin_txt_color">#AEABAB</color>
+    <color name="pin_cancel_btn_txt">#555555</color>
+    <color name="cart_tax_total_color">#424242</color>
+    <color name="white_shade1">#F8F5F6</color>
+    <color name="white_shade2">#FEE0E2</color>
+
+</resources>

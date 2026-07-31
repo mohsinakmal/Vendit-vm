@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <ImageView
+        android:id="@+id/dispenseImg"
+        android:layout_width="@dimen/_167sdp"
+        android:layout_height="@dimen/_125sdp"
+        android:layout_marginBottom="@dimen/_100sdp"
+        android:src="@drawable/dispense_img_gf"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <ProgressBar
+        android:id="@+id/paymentProgress"
+        android:layout_width="@dimen/_33sdp"
+        android:layout_height="@dimen/_33sdp"
+        android:indeterminate="true"
+        android:indeterminateTint="@color/red"
+        android:layout_marginTop="@dimen/_80sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/dispenseImg" />
+
+    <TextView
+        android:id="@+id/progressTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:tag="urdu_text"
+        android:fontFamily="@font/avenir_heavy"
+        android:gravity="center"
+        android:text="@string/please_wait"
+        android:textColor="@color/l_black"
+        android:textSize="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_24sdp"
+        app:layout_constraintEnd_toEndOf="@+id/paymentProgress"
+        app:layout_constraintStart_toStartOf="@+id/paymentProgress"
+        app:layout_constraintTop_toBottomOf="@+id/paymentProgress" />
+
+    <TextView
+        android:id="@+id/totalPayableTitle"
+        android:layout_width="wrap_content"
+        android:tag="urdu_text"
+        android:layout_height="wrap_content"
+        android:fontFamily="@font/avenir_next_regular"
+        android:gravity="center"
+        android:text="@string/your_item_is_dispensing"
+        android:textColor="@color/l_black"
+        android:textSize="@dimen/_12sdp"
+        android:layout_marginTop="@dimen/_4sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/progressTitle" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

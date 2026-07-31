@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@+id/configFragment">
+
+    <fragment
+        android:id="@+id/configFragment"
+        android:name="com.ys.vendingif.Fragments.ConfigFragment"
+        android:label="Home Fragment"
+        tools:layout="@layout/config_fragment" />
+
+    <fragment
+        android:id="@+id/bannerFragment"
+        android:name="com.ys.vendingif.Fragments.Idle.BannerFragment"
+        android:label="banner Fragment"
+        tools:layout="@layout/banner_fragment" />
+    <fragment
+        android:id="@+id/videoFragment"
+        android:name="com.ys.vendingif.Fragments.Idle.VideoFragment"
+        android:label="video Fragment"
+        tools:layout="@layout/video_fragment" />
+    <fragment
+        android:id="@+id/bannerVideoFragment"
+        android:name="com.ys.vendingif.Fragments.Idle.BannerVideoFragment"
+        android:label="banner video Fragment"
+        tools:layout="@layout/banner_video_fragment" />
+    <fragment
+        android:id="@+id/productFragment"
+        android:name="com.ys.vendingif.Fragments.ProductsFragment"
+        android:label="product Fragment"
+        tools:layout="@layout/products_fragment" />
+    <fragment
+        android:id="@+id/paymentFragment"
+        android:name="com.ys.vendingif.Fragments.Payment.PaymentMethodFragment"
+        android:label="payment Fragment"
+        tools:layout="@layout/payment_method_fragment" />
+    <fragment
+        android:id="@+id/cardPaymentFragment"
+        android:name="com.ys.vendingif.Fragments.Payment.CardPaymentFragment"
+        android:label="Card Fragment"
+        tools:layout="@layout/card_payment_fragment" />
+    <fragment
+        android:id="@+id/cashPaymentFragment"
+        android:name="com.ys.vendingif.Fragments.Payment.CashPaymentFragment"
+        android:label="cash Fragment"
+        tools:layout="@layout/cash_payment_fragment" />
+    <fragment
+        android:id="@+id/itemDispensingFragment"
+        android:name="com.ys.vendingif.Fragments.ItemDispensingFragment"
+        android:label="dispense Fragment"
+        tools:layout="@layout/item_dispensing_fragment" />
+    <fragment
+        android:id="@+id/thankYouFragment"
+        android:name="com.ys.vendingif.Fragments.ThankYouFragment"
+        android:label="thank you Fragment"
+        tools:layout="@layout/thank_u_fragment" />
+    <fragment
+        android:id="@+id/testDispenseFragment"
+        android:name="com.ys.vendingif.Fragments.TestDP.TestDispenseFragment"
+        android:label="test dispense Fragment"
+        tools:layout="@layout/test_dispense_fragment" />
+    <fragment
+        android:id="@+id/testPaymentFragment"
+        android:name="com.ys.vendingif.Fragments.TestDP.TestPaymentFragment"
+        android:label="test dispense Fragment"
+        tools:layout="@layout/test_payment_fragment" />
+    <fragment
+        android:id="@+id/voidPaymentFragment"
+        android:name="com.ys.vendingif.Fragments.TestDP.VoidPaymentFragment"
+        android:label="void payment Fragment"
+        tools:layout="@layout/void_payment_fragment" />
+    <fragment
+        android:id="@+id/testPaymentDispenseFragment"
+        android:name="com.ys.vendingif.Fragments.TestDP.TestDispensePaymentFragment"
+        android:label="test dispense Fragment"
+        tools:layout="@layout/test_dispense_payment_fragment" />
+
+</navigation>

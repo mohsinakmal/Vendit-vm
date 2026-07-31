@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <!-- Back Button -->
+    <ImageButton
+        android:id="@+id/backBtn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_11sdp"
+        android:layout_marginStart="@dimen/_15sdp"
+        android:clickable="true"
+        android:focusable="true"
+        android:background="@drawable/back_button_style"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <ImageView
+        android:id="@+id/version_NameId"
+        android:layout_width="@dimen/_93sdp"
+        android:layout_height="@dimen/_24sdp"
+        android:src="@drawable/logo_with_txt"
+        app:layout_constraintBottom_toBottomOf="@+id/backBtn"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/backBtn" />
+
+
+    <TextView
+        android:id="@+id/logoID"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:tag="urdu_text"
+        android:fontFamily="@font/avenir_next_regular"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:text="@string/test_payment"
+        android:textColor="@color/l_black"
+        android:textSize="@dimen/_15sdp"
+        android:layout_marginTop="@dimen/_33sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/version_NameId" />
+    <EditText
+        android:id="@+id/edtAmount"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/_33sdp"
+        android:layout_marginHorizontal="@dimen/_25sdp"
+        android:layout_marginTop="@dimen/_23sdp"
+        android:background="@drawable/edit_bg"
+        android:drawableStart="@drawable/vending_icon"
+        android:drawablePadding="@dimen/_5sdp"
+        android:fontFamily="@font/avenir_next_regular"
+        android:hint="@string/enter_amount"
+        android:inputType="numberDecimal"
+        android:padding="@dimen/_11sdp"
+        android:textColor="@color/l_black"
+        android:textColorHint="@color/edt_hint_color"
+        android:textSize="@dimen/_9sdp"
+        android:gravity="left|center_vertical"
+        android:textAlignment="viewStart"
+        android:textDirection="ltr"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/logoID" />
+
+    <Button
+        android:id="@+id/payBtn"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/_35sdp"
+        android:layout_marginTop="@dimen/_15sdp"
+        android:background="@drawable/red_button_style"
+        android:fontFamily="@font/avenir_heavy"
+        android:text="@string/pay"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_12sdp"
+        app:layout_constraintEnd_toEndOf="@+id/edtAmount"
+        app:layout_constraintStart_toStartOf="@+id/edtAmount"
+        app:layout_constraintTop_toBottomOf="@id/edtAmount" />
+
+    <TextView
+        android:id="@+id/dispenseResponse"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_15sdp"
+        android:textSize="@dimen/_10sdp"
+        android:textColor="@color/l_black"
+        android:fontFamily="@font/avenir_heavy"
+        app:layout_constraintEnd_toEndOf="@+id/payBtn"
+        app:layout_constraintStart_toStartOf="@+id/payBtn"
+        app:layout_constraintTop_toBottomOf="@+id/payBtn" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

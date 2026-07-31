@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/prodNameTxt"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:drawableStart="@drawable/fire_icon"
+        android:drawablePadding="@dimen/_5sdp"
+        android:tag="urdu_text"
+        android:fontFamily="@font/avenir_heavy"
+        android:gravity="center_vertical"
+        android:maxLines="2"
+        android:text="Top Selling Products"
+        android:textColor="@color/product_nam_color"
+        android:textSize="@dimen/_10sdp"
+        android:layout_marginStart="@dimen/_13sdp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvProd"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginTop="@dimen/_9sdp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/prodNameTxt" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
